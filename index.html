@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 10: Zinc</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 10:Zinc</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Imaginar, diseñar y evaluar el uso de la IA como herramienta para reducir desigualdades y mejorar la calidad de vida con enfoque ético.</li>
+                                        <li>Analizar casos de uso de IA para acceso a salud, educación, justicia y medio ambiente.</li>
+                                        <li>Explorar proyectos de IA en comunidades vulnerables.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Concepto de una solución de IA para un ODS, definiendo el microproblema, la solución y el conjunto de datos clave.</li>
+                                        <li>"Tweet de Aprendizaje" individual con una filosofía personal sobre el propósito ético de la innovación tecnológica.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento crítico sobre los componentes de un proyecto de impacto, de la misión final del semestre anterior.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: Verdadero o Falso Exprés.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Vamos a empezar con una prueba de fuego para sus marcos estratégicos. Les leeré afirmaciones sobre lo que hace que un proyecto de impacto sea exitoso. Pulgar arriba 👍 si es una premisa correcta, pulgar abajo 👎 si es un error conceptual. <br>
+                                 <ol>
+                                    <li>'Una idea de proyecto brillante es suficiente para conseguir apoyo, incluso sin una métrica de impacto clara'.(Pausa). Veo pulgares abajo. Correcto, sin métricas, una idea es solo una buena intención.</li> 
+                                    <li>'Un buen proyecto se enfoca más en la tecnología de la solución que en la profundidad del problema que resuelve'.(Pausa). Pulgares abajo. Exacto, el problema es el rey. La tecnología es solo la herramienta.”</li>
+                                 </ol></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"En las misiones pasadas, hemos dedicado mucho tiempo a analizar los riesgos, los sesgos y los peligros de la IA. Hemos aprendido a ser críticos y a auditar sus fallos. Hoy, cambiamos la lente. No vamos a enfocarnos en lo que la IA puede destruir, sino en lo que puede construir. Hoy, son los innovadores que diseñan IA para la justicia social".</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Zinc.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien saludando a Ada. Cuando les solicitan qué misión van a desbloquear, la clave es:Misión Zinc. 💡 Ada les presentará un portafolio de casos reales donde la IA se está usando para resolver algunos de los problemas más grandes de la humanidad. Su objetivo es analizar estos casos y extraer los principios de diseño que los hacen exitosos.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un reto de diseño conceptual para crear una solución de IA enfocada en un Objetivo de Desarrollo Sostenible (ODS).</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Laboratorio de Innovación Social - IA para los ODS.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"La IA no es buena o mala, es una herramienta. Su valor depende de la magnitud y la nobleza del problema que le pidamos resolver. Hoy, en este laboratorio, su misión es precisamente esa: van a elegir un gran desafío de la humanidad y van a diseñar el concepto de una solución de IA para atacarlo. Hoy no son estudiantes, son un laboratorio de innovación social de las Naciones Unidas."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Sprint de Diseño para el Impacto.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“En sus equipos, sigan este sprint de diseño de 3 pasos. Tienen 5 minutos. <br>
+                                 <ol>
+                                    <li>Seleccionen un campo de batalla: Elijan UNO de estos Objetivos de Desarrollo Sostenible: Hambre Cero, Salud y Bienestar, o Educación de Calidad.</li> 
+                                    <li>Definan el microproblema: No pueden resolver todo el objetivo. Dentro del que eligieron, definan un problema específico y manejable. (Ej: Dentro de 'Hambre Cero', el problema es 'el desperdicio masivo de alimentos en los supermercados'). Sean precisos.</li> 
+                                    <li>Ideen la solución IA: Ahora sí, la idea. ¿Cómo puede la IA resolver ESE microproblema? (Ej: 'Una IA que analiza los datos de inventario de los supermercados para predecir los excedentes y conectarlos automáticamente con bancos de alimentos locales antes de que la comida expire').</li> 
+                                    <li>El conjunto de datos Clave: ¿Qué dato fundamental necesitaría su IA para funcionar? (Ej: 'Datos de ventas diarias, fechas de caducidad, inventario en tiempo real').</li>
+                                 </ol> 
+                                 Diseñen su concepto.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: El Pitch de Innovación.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Ahora, cada laboratorio presentará su concepto. Tienen 60 segundos. No me expliquen los detalles técnicos. Véndanme la visión. ¿Qué problema atacan? ¿Cómo su idea de IA cambia las reglas del juego para ese problema? ¿Cuál es el impacto potencial si su solución se implementara a escala global? Inspiren a la sala con el poder de su idea."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar el aprendizaje en un principio personal sobre el rol de la tecnología en la sociedad.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Ticket de Salida: Principio del Tecnólogo Ético.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para concluir, forjemos el principio que guiará su trabajo futuro con la tecnología. Redacten un tweet que define su filosofía sobre cómo y para qué debe utilizarse la innovación.<br>📣Ejemplo del maestro: La tecnología no tiene un propósito, nosotros sí. Mi compromiso: no solo preguntarme '¿qué puede hacer la IA?', sino '¿qué debería hacer la IA por la humanidad?'. #DiseñoConIntención <br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 11. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su principio con un compañero. Analicen cómo sus visiones se alinean en la búsqueda de una tecnología más humana y justa".</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 12. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy no solo imaginaron el futuro, lo diseñaron. Demostraron que la inteligencia artificial puede ser una de las herramientas más poderosas para la justicia social, si hay mentes brillantes y éticas como las suyas dirigiéndola. Nunca pierdan esa visión. Misión completada. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
